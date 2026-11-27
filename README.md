@@ -12,42 +12,30 @@ I enjoy working with data, building machine learning models, and developing prac
 - 📍 Bengaluru, India
 
 ---
-
-### 🛠️ Technical Skills
+### 🛠️ Tech Stack & Skills
 
 **Programming Languages**
-- Python
-- SQL
 
-**Data Analysis**
-- NumPy
-- Pandas
-- Matplotlib
-- Seaborn
-- Exploratory Data Analysis (EDA)
-- Data Cleaning and Visualization
+![Python](https://skillicons.dev/icons?i=python,mysql)
 
-**Machine Learning & AI**
-- Scikit-learn
-- Regression and Classification
-- Model Evaluation
-- Hyperparameter Tuning
-- Neural Networks
-- Computer Vision
-- YOLOv11
-- Generative AI
+**Data Science & Machine Learning**
 
-**Tools & Technologies**
-- Git & GitHub
-- Jupyter Notebook
-- Google Colab
-- Power BI
-- MySQL
-- Flask
-- OpenCV
-- Google Cloud Platform
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 
----
+**Tools & Platforms**
+
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,anaconda,mysql,flask,gcp)
+
+**Other Technologies**
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)
+![YOLO](https://img.shields.io/badge/YOLOv11-111F68?style=for-the-badge&logoColor=white)
 
 ### 🚀 Featured Projects
 
